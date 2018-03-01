@@ -1,3 +1,5 @@
-#2 epoch 2layer 93.9% similar with CRF<br>
+#2 epoch 2layer 93.9% similar with CRF,最后一个是sigmoid<br>
 #10 epoch 2layer 94.39% <br> 
-#5 epoch 3layer 94.39%<br>
+
+
+#2 epoch 2layer 91.9%,最后一个是tanh<br> 

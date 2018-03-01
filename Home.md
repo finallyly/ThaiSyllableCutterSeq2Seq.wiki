@@ -3,4 +3,5 @@
 
 
 #2 epoch 2layer 91.9%,最后一个是tanh<br>
-#单项，2 epoch 2layer 20.5%,最后一个是tanh<br>
+#单正向，2 epoch 2layer 20.5%,最后一个是tanh<br>
+#单反向，2 epoch 2layer 28.63%,最后一个是tanh<br>
